@@ -10,14 +10,15 @@ const HEIGHT = {
  * Chaitra Financial Solutions brand mark.
  * Logo is vertically stacked; constrain height and preserve aspect ratio.
  */
-export default function Logo({ size = 'md', className = '' }) {
+export default function Logo({ size = 'md', className = '', decorative = false }) {
   return (
     <img
       src={logoSrc}
-      alt="Chaitra Financial Solutions"
+      alt={decorative ? '' : 'Chaitra Financial Services'}
       width={160}
       height={48}
-      className={`w-auto max-w-[200px] object-contain object-left ${HEIGHT[size]} ${className}`}
+      aria-hidden={decorative}
+      className={`w-auto object-contain object-left ${HEIGHT[size]} ${className}`}
       decoding="async"
     />
   );

@@ -1,6 +1,6 @@
 import React from 'react';
 import { FOOTER_COLUMNS } from '../../data/footer';
-import Logo from '../common/Logo';
+import BrandLockup from '../common/BrandLockup';
 
 export default function Footer() {
   return (
@@ -17,8 +17,8 @@ export default function Footer() {
         "
       >
         <div className="space-y-md col-span-1">
-          <a href="#" className="inline-block no-underline" aria-label="Chaitra Financial Solutions – home">
-            <Logo size="lg" className="max-w-[220px]" />
+          <a href="#" className="inline-block no-underline" aria-label="Chaitra Financial Services – home">
+            <BrandLockup logoSize="sm" />
           </a>
           <p
             className="
@@ -92,7 +92,7 @@ export default function Footer() {
             text-secondary dark:text-[#bec6e0]
           "
         >
-          © {new Date().getFullYear()} Chaitra Financial Solutions. All rights
+          © {new Date().getFullYear()} Chaitra Financial Services. All rights
           reserved. Regulatory Member: SEBI / CIBIL Authorized Partner.
         </p>
       </div>
