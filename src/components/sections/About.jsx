@@ -54,7 +54,7 @@ export default function About() {
 
           <div className="space-y-sm text-secondary dark:text-[#bec6e0]">
             <p className="text-body-md">
-              At Chaitra Financial, we recognize that the path to capital is
+              At Chaitra Financial Solutions, we recognize that the path to capital is
               often obscured by complex regulatory frameworks. Our approach is
               architectural—we do not just apply for loans; we build the entire
               financial profile of our clients to meet the most stringent
