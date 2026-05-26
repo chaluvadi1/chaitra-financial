@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { NAV_LINKS } from '../../data/navigation';
-import Logo from '../common/Logo';
+import BrandLockup from '../common/BrandLockup';
 
 export default function NavBar({ isDark, onToggleDark }) {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -18,8 +18,8 @@ export default function NavBar({ isDark, onToggleDark }) {
       "
     >
       <div className="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto w-full">
-        <a href="#" className="shrink-0 no-underline" aria-label="Chaitra Financial Solutions – home">
-          <Logo size="md" className="md:h-11 max-w-[180px] md:max-w-[200px]" />
+        <a href="#" className="shrink-0 no-underline" aria-label="Chaitra Financial Services – home">
+          <BrandLockup logoSize="sm" />
         </a>
 
         <nav className="hidden md:flex items-center gap-md" aria-label="Main">
