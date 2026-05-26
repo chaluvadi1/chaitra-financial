@@ -1,9 +1,9 @@
 import logoSrc from '../../images/ChaitraLogo.png';
 
 const HEIGHT = {
-  sm: 'h-8',   /* 32px – compact */
-  md: 'h-10',  /* 40px – navbar */
-  lg: 'h-14',  /* 56px – footer */
+  sm: 'h-10',   /* 32px – compact */
+  md: 'h-12',  /* 40px – navbar */
+  lg: 'h-16',  /* 56px – footer */
 };
 
 /**
