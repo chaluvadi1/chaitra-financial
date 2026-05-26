@@ -22,7 +22,7 @@ export default function CTA() {
               text-on-primary dark:text-[#85f8c4]
             "
           >
-            Start Your Financial Journey
+            Walk into our office or call us today
           </h2>
 
           <p
@@ -31,12 +31,12 @@ export default function CTA() {
               text-on-primary dark:text-[#85f8c4]
             "
           >
-            Our advisors are ready to provide a preliminary assessment of your
-            financial health or corporate compliance requirements.
+            Chaitra Financial Solutions, No. 4 , Srilekha Buildings, Opp.  P R Guest House, 3rd Lane Santhapet, Ongole - 523001
           </p>
 
           <div className="pt-md flex flex-col md:flex-row justify-center gap-md">
-            <button
+            <a href="tel:+919069972999" className="text-on-primary dark:text-[#85f8c4]"><b>Phone: 9069972999</b> </a>
+            {/* <button
               type="button"
               className="
                 bg-on-primary dark:bg-[#68dba9]
@@ -60,7 +60,7 @@ export default function CTA() {
               "
             >
               Download Brochure
-            </button>
+            </button> */}
           </div>
         </div>
       </div>
