@@ -1,5 +1,6 @@
 import React from 'react';
 import { FOOTER_COLUMNS } from '../../data/footer';
+import Logo from '../common/Logo';
 
 export default function Footer() {
   return (
@@ -16,14 +17,9 @@ export default function Footer() {
         "
       >
         <div className="space-y-md col-span-1">
-          <div
-            className="
-              text-headline-sm font-bold
-              text-primary dark:text-[#68dba9]
-            "
-          >
-            Chaitra Financial
-          </div>
+          <a href="#" className="inline-block no-underline" aria-label="Chaitra Financial Solutions – home">
+            <Logo size="lg" className="max-w-[220px]" />
+          </a>
           <p
             className="
               text-body-md
@@ -96,7 +92,7 @@ export default function Footer() {
             text-secondary dark:text-[#bec6e0]
           "
         >
-          © {new Date().getFullYear()} Chaitra Financial Services. All rights
+          © {new Date().getFullYear()} Chaitra Financial Solutions. All rights
           reserved. Regulatory Member: SEBI / CIBIL Authorized Partner.
         </p>
       </div>

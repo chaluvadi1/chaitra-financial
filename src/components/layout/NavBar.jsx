@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { NAV_LINKS } from '../../data/navigation';
+import Logo from '../common/Logo';
 
 export default function NavBar({ isDark, onToggleDark }) {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -17,15 +18,8 @@ export default function NavBar({ isDark, onToggleDark }) {
       "
     >
       <div className="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto w-full">
-        <a
-          href="#"
-          className="
-            text-headline-sm font-bold tracking-tight
-            text-primary dark:text-[#68dba9]
-            no-underline
-          "
-        >
-          Chaitra Financial
+        <a href="#" className="shrink-0 no-underline" aria-label="Chaitra Financial Solutions – home">
+          <Logo size="md" className="md:h-11 max-w-[180px] md:max-w-[200px]" />
         </a>
 
         <nav className="hidden md:flex items-center gap-md" aria-label="Main">
